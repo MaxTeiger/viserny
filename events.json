@@ -1,5 +1,5 @@
 {
-"maj": "2026-11-28",
+"maj": "2026-11-29",
 "rayon_km": 25,
 "evenements": [
 {
@@ -14,22 +14,6 @@
 ],
 "types": [
 "Exposition"
-],
-"lien": "",
-"resume": ""
-},
-{
-"titre": "Faites vos jeux !",
-"commune": "Alise-Sainte-Reine",
-"km": 14,
-"periodes": [
-[
-"2026-04-04",
-"2026-11-29"
-]
-],
-"types": [
-"Enfants"
 ],
 "lien": "",
 "resume": ""
@@ -112,38 +96,6 @@
 "resume": ""
 },
 {
-"titre": "Enquête dans les camps de César",
-"commune": "Alise-Sainte-Reine",
-"km": 14,
-"periodes": [
-[
-"2026-11-01",
-"2026-11-29"
-]
-],
-"types": [
-"Visite"
-],
-"lien": "",
-"resume": ""
-},
-{
-"titre": "Atelier de kinésiologie ludique® - Semur en Auxois",
-"commune": "Semur-en-Auxois",
-"km": 9,
-"periodes": [
-[
-"2026-11-13",
-"2026-12-13"
-]
-],
-"types": [
-"Enfants"
-],
-"lien": "https://form.jotform.com/253305979386370",
-"resume": ""
-},
-{
 "titre": "Impermanence",
 "commune": "Ménétreux-le-Pitois",
 "km": 14,
@@ -192,82 +144,6 @@
 "resume": ""
 },
 {
-"titre": "Théâtre \"C’est pas clerc\"",
-"commune": "Époisses",
-"km": 8,
-"periodes": [
-[
-"2026-11-28",
-"2026-11-29"
-]
-],
-"types": [
-"Théâtre"
-],
-"lien": "",
-"resume": ""
-},
-{
-"titre": "Atelier découverte des plantes médicinales alliées de la ménopause",
-"commune": "Semur-en-Auxois",
-"km": 9,
-"periodes": [
-[
-"2026-11-28",
-"2026-11-28"
-]
-],
-"types": [],
-"lien": "https://www.facebook.com/lespetitesherbesdodette",
-"resume": ""
-},
-{
-"titre": "Arpentage autour de l'écoféministe Val Plumwood : \"Gaïa, la nourriture et la mort\"",
-"commune": "Semur-en-Auxois",
-"km": 9,
-"periodes": [
-[
-"2026-11-28",
-"2026-11-28"
-]
-],
-"types": [],
-"lien": "",
-"resume": ""
-},
-{
-"titre": "Atelier aquarelle",
-"commune": "Semur-en-Auxois",
-"km": 10,
-"periodes": [
-[
-"2026-11-28",
-"2026-11-28"
-]
-],
-"types": [],
-"lien": "",
-"resume": ""
-},
-{
-"titre": "STAGE Chanter comme on joue",
-"commune": "Rougemont",
-"km": 12,
-"periodes": [
-[
-"2026-11-28",
-"2026-11-28"
-],
-[
-"2026-11-29",
-"2026-11-29"
-]
-],
-"types": [],
-"lien": "",
-"resume": ""
-},
-{
 "titre": "Exposition de crèches et féerie de Noël 2026",
 "commune": "Flavigny-sur-Ozerain",
 "km": 19,
@@ -283,34 +159,6 @@
 "Fête"
 ],
 "lien": "https://flavignyanimations.wordpress.com/les-animations/lexposition-de-creches/",
-"resume": ""
-},
-{
-"titre": "Cercle de Pardon",
-"commune": "Époisses",
-"km": 8,
-"periodes": [
-[
-"2026-11-29",
-"2026-11-29"
-]
-],
-"types": [],
-"lien": "",
-"resume": ""
-},
-{
-"titre": "UN MOMENT THEATRE",
-"commune": "La Roche-en-Brenil",
-"km": 22,
-"periodes": [
-[
-"2026-11-29",
-"2026-11-29"
-]
-],
-"types": [],
-"lien": "",
 "resume": ""
 },
 {
@@ -1306,6 +1154,20 @@
 "resume": ""
 },
 {
+"titre": "Invitation gourmande - Traiteur Notre Dame",
+"commune": "Saint-Euphrône",
+"km": 12,
+"periodes": [
+[
+"2026-12-04",
+"2026-12-04"
+]
+],
+"types": [],
+"lien": "",
+"resume": ""
+},
+{
 "titre": "Marché de Noël éphémère",
 "commune": "Venarey-les-Laumes",
 "km": 13,
@@ -1374,6 +1236,20 @@
 "resume": ""
 },
 {
+"titre": "Atelier : Mes préparatifs de fêtes zéro déchet",
+"commune": "Vic-de-Chassenay",
+"km": 10,
+"periodes": [
+[
+"2026-12-05",
+"2026-12-05"
+]
+],
+"types": [],
+"lien": "https://gestesdor.cotedor.fr/ateliers-anti-gaspi/",
+"resume": ""
+},
+{
 "titre": "À la découverte du milan royal et des actions menées en sa faveur",
 "commune": "Pouillenay",
 "km": 15,
@@ -1421,6 +1297,20 @@
 "resume": ""
 },
 {
+"titre": "Thé dansant",
+"commune": "La Roche-Vanneau",
+"km": 21,
+"periodes": [
+[
+"2026-12-06",
+"2026-12-06"
+]
+],
+"types": [],
+"lien": "",
+"resume": ""
+},
+{
 "titre": "Repas animé du Téléthon - Trois communes ensemble pour le Téléthon",
 "commune": "Saint-Germain-de-Modéon",
 "km": 23,
@@ -1446,6 +1336,22 @@
 ],
 "types": [],
 "lien": "http://www.mediatheque-venarey.net/",
+"resume": ""
+},
+{
+"titre": "Noël à la Saussiotte",
+"commune": "Semur-en-Auxois",
+"km": 9,
+"periodes": [
+[
+"2026-12-09",
+"2026-12-09"
+]
+],
+"types": [
+"Enfants"
+],
+"lien": "https://www.centresocialsemur.fr/",
 "resume": ""
 },
 {
@@ -1476,6 +1382,20 @@
 ],
 "types": [],
 "lien": "https://www.maisonpourtous-semur.fr/",
+"resume": ""
+},
+{
+"titre": "Atelier de Noël : pliage en folie",
+"commune": "Semur-en-Auxois",
+"km": 9,
+"periodes": [
+[
+"2026-12-11",
+"2026-12-11"
+]
+],
+"types": [],
+"lien": "",
 "resume": ""
 },
 {
@@ -1643,6 +1563,22 @@
 "resume": ""
 },
 {
+"titre": "Atelier de kinésiologie ludique® - Semur en Auxois",
+"commune": "Semur-en-Auxois",
+"km": 9,
+"periodes": [
+[
+"2026-12-13",
+"2026-12-13"
+]
+],
+"types": [
+"Enfants"
+],
+"lien": "https://form.jotform.com/253305979386370",
+"resume": ""
+},
+{
 "titre": "Marché de Noël, Précy",
 "commune": "Précy-sous-Thil",
 "km": 20,
@@ -1687,6 +1623,20 @@
 "Enfants"
 ],
 "lien": "http://www.lepetittraindelyonne.fr/",
+"resume": ""
+},
+{
+"titre": "Atelier écriture avec Anne M.",
+"commune": "Semur-en-Auxois",
+"km": 9,
+"periodes": [
+[
+"2026-12-15",
+"2026-12-15"
+]
+],
+"types": [],
+"lien": "",
 "resume": ""
 },
 {
@@ -1739,6 +1689,20 @@
 "resume": ""
 },
 {
+"titre": "Atelier gravure avec Adeline Piovoso",
+"commune": "Semur-en-Auxois",
+"km": 9,
+"periodes": [
+[
+"2026-12-19",
+"2026-12-19"
+]
+],
+"types": [],
+"lien": "",
+"resume": ""
+},
+{
 "titre": "Noël avec les ânes",
 "commune": "Massingy-lès-Semur",
 "km": 11,
@@ -1783,20 +1747,6 @@
 "types": [
 "Sport"
 ],
-"lien": "",
-"resume": ""
-},
-{
-"titre": "Thé dansant",
-"commune": "La Roche-Vanneau",
-"km": 21,
-"periodes": [
-[
-"2026-12-20",
-"2026-12-20"
-]
-],
-"types": [],
 "lien": "",
 "resume": ""
 },
@@ -2041,6 +1991,22 @@
 "Spectacle"
 ],
 "lien": "",
+"resume": ""
+},
+{
+"titre": "Découvrir la Forteresse de Thil en s'amusant",
+"commune": "Vic-sous-Thil",
+"km": 21,
+"periodes": [
+[
+"2027-07-03",
+"2027-08-31"
+]
+],
+"types": [
+"Enfants"
+],
+"lien": "https://www.forteresse-de-thil.fr/",
 "resume": ""
 },
 {
