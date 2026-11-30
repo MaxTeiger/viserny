@@ -1,23 +1,7 @@
 {
-"maj": "2026-11-29",
+"maj": "2026-11-30",
 "rayon_km": 25,
 "evenements": [
-{
-"titre": "Exposition temporaire : César, tous les chemins mènent à Rome Saison 2",
-"commune": "Alise-Sainte-Reine",
-"km": 14,
-"periodes": [
-[
-"2026-02-07",
-"2026-11-30"
-]
-],
-"types": [
-"Exposition"
-],
-"lien": "",
-"resume": ""
-},
 {
 "titre": "Recrutement choriste au Chœur de Haute Côte d'Or",
 "commune": "Crépand",
