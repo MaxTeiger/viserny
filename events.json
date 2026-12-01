@@ -1,7 +1,21 @@
 {
-"maj": "2026-11-30",
+"maj": "2026-12-01",
 "rayon_km": 25,
 "evenements": [
+{
+"titre": "Atelier mettre du sens dans son assiette",
+"commune": "Darcey",
+"km": 21,
+"periodes": [
+[
+"2026-09-08",
+"2027-09-07"
+]
+],
+"types": [],
+"lien": "",
+"resume": ""
+},
 {
 "titre": "Recrutement choriste au Chœur de Haute Côte d'Or",
 "commune": "Crépand",
@@ -10,6 +24,34 @@
 [
 "2026-09-15",
 "2027-06-29"
+]
+],
+"types": [],
+"lien": "",
+"resume": ""
+},
+{
+"titre": "Atelier d'écriture",
+"commune": "Darcey",
+"km": 21,
+"periodes": [
+[
+"2026-09-15",
+"2027-09-15"
+]
+],
+"types": [],
+"lien": "",
+"resume": ""
+},
+{
+"titre": "Challenge Zéro Déchet",
+"commune": "Darcey",
+"km": 21,
+"periodes": [
+[
+"2026-09-22",
+"2027-09-28"
 ]
 ],
 "types": [],
@@ -29,6 +71,20 @@
 "types": [
 "Exposition"
 ],
+"lien": "",
+"resume": ""
+},
+{
+"titre": "Conversation anglaise à la Cense des Possibles",
+"commune": "Darcey",
+"km": 21,
+"periodes": [
+[
+"2026-10-06",
+"2027-10-05"
+]
+],
+"types": [],
 "lien": "",
 "resume": ""
 },
@@ -66,17 +122,19 @@
 "resume": ""
 },
 {
-"titre": "Vente de sapins au profit du téléthon",
-"commune": "Saint-Rémy",
-"km": 8,
+"titre": "Georges",
+"commune": "Ménétreux-le-Pitois",
+"km": 14,
 "periodes": [
 [
-"2026-11-01",
-"2026-12-01"
+"2026-11-15",
+"2027-03-14"
 ]
 ],
-"types": [],
-"lien": "",
+"types": [
+"Exposition"
+],
+"lien": "https://laporcherie.com/",
 "resume": ""
 },
 {
@@ -93,22 +151,6 @@
 "Exposition"
 ],
 "lien": "http://www.laporcherie.com/",
-"resume": ""
-},
-{
-"titre": "Georges",
-"commune": "Ménétreux-le-Pitois",
-"km": 14,
-"periodes": [
-[
-"2026-11-15",
-"2027-03-14"
-]
-],
-"types": [
-"Exposition"
-],
-"lien": "https://laporcherie.com/",
 "resume": ""
 },
 {
@@ -160,82 +202,6 @@
 "Enfants"
 ],
 "lien": "",
-"resume": ""
-},
-{
-"titre": "Coup de Cœur surprise AFCAE",
-"commune": "Semur-en-Auxois",
-"km": 9,
-"periodes": [
-[
-"2026-12-01",
-"2026-12-01"
-],
-[
-"2027-01-05",
-"2027-01-05"
-],
-[
-"2027-02-02",
-"2027-02-02"
-],
-[
-"2027-03-02",
-"2027-03-02"
-],
-[
-"2027-04-06",
-"2027-04-06"
-],
-[
-"2027-05-04",
-"2027-05-04"
-],
-[
-"2027-06-01",
-"2027-06-01"
-],
-[
-"2027-07-06",
-"2027-07-06"
-]
-],
-"types": [
-"Cinéma"
-],
-"lien": "https://www.ticketingcine.com/?EMS1153#showmovie?id=SOF6K",
-"resume": ""
-},
-{
-"titre": "Sophro-balade",
-"commune": "Semur-en-Auxois",
-"km": 9,
-"periodes": [
-[
-"2026-12-01",
-"2026-12-01"
-],
-[
-"2026-12-08",
-"2026-12-08"
-],
-[
-"2026-12-15",
-"2026-12-15"
-],
-[
-"2026-12-22",
-"2026-12-22"
-],
-[
-"2026-12-29",
-"2026-12-29"
-]
-],
-"types": [
-"Sport"
-],
-"lien": "https://www.corinecastella.com/",
 "resume": ""
 },
 {
@@ -1170,6 +1136,22 @@
 "resume": ""
 },
 {
+"titre": "Soirée “bûcheron.e.s et tartiflette\"",
+"commune": "Darcey",
+"km": 21,
+"periodes": [
+[
+"2026-12-04",
+"2026-12-04"
+]
+],
+"types": [
+"Animation"
+],
+"lien": "",
+"resume": ""
+},
+{
 "titre": "Les Lumières de Noël à Nogent-Les-Montbard",
 "commune": "Nogent-lès-Montbard",
 "km": 8,
@@ -1306,6 +1288,34 @@
 ],
 "types": [],
 "lien": "",
+"resume": ""
+},
+{
+"titre": "Sophro-balade",
+"commune": "Semur-en-Auxois",
+"km": 9,
+"periodes": [
+[
+"2026-12-08",
+"2026-12-08"
+],
+[
+"2026-12-15",
+"2026-12-15"
+],
+[
+"2026-12-22",
+"2026-12-22"
+],
+[
+"2026-12-29",
+"2026-12-29"
+]
+],
+"types": [
+"Sport"
+],
+"lien": "https://www.corinecastella.com/",
 "resume": ""
 },
 {
@@ -1531,6 +1541,23 @@
 "resume": ""
 },
 {
+"titre": "Concert de Noël - Duo Recuerdos",
+"commune": "Genay",
+"km": 4,
+"periodes": [
+[
+"2026-12-13",
+"2026-12-13"
+]
+],
+"types": [
+"Concert",
+"Spectacle"
+],
+"lien": "https://www.eventim-light.com/fr/a/699dacf274047b00edd53f8c/e/6ad0d575e7ff5dfcdf57411c",
+"resume": ""
+},
+{
 "titre": "Stage Hunter",
 "commune": "Semur-en-Auxois",
 "km": 9,
@@ -1657,6 +1684,20 @@
 "resume": ""
 },
 {
+"titre": "Atelier gravure avec Adeline Piovoso",
+"commune": "Semur-en-Auxois",
+"km": 9,
+"periodes": [
+[
+"2026-12-19",
+"2026-12-19"
+]
+],
+"types": [],
+"lien": "",
+"resume": ""
+},
+{
 "titre": "Concert de Noël de l'EMDAM",
 "commune": "Semur-en-Auxois",
 "km": 9,
@@ -1673,9 +1714,9 @@
 "resume": ""
 },
 {
-"titre": "Atelier gravure avec Adeline Piovoso",
-"commune": "Semur-en-Auxois",
-"km": 9,
+"titre": "Bain de Gongs - Ballade sous les étoiles, au plus long de la Nuit.",
+"commune": "Époisses",
+"km": 10,
 "periodes": [
 [
 "2026-12-19",
@@ -1683,7 +1724,7 @@
 ]
 ],
 "types": [],
-"lien": "",
+"lien": "https://www.joia-maisondejoie.fr/",
 "resume": ""
 },
 {
@@ -1770,6 +1811,46 @@
 ],
 "types": [],
 "lien": "",
+"resume": ""
+},
+{
+"titre": "Coup de Cœur surprise AFCAE",
+"commune": "Semur-en-Auxois",
+"km": 9,
+"periodes": [
+[
+"2027-01-05",
+"2027-01-05"
+],
+[
+"2027-02-02",
+"2027-02-02"
+],
+[
+"2027-03-02",
+"2027-03-02"
+],
+[
+"2027-04-06",
+"2027-04-06"
+],
+[
+"2027-05-04",
+"2027-05-04"
+],
+[
+"2027-06-01",
+"2027-06-01"
+],
+[
+"2027-07-06",
+"2027-07-06"
+]
+],
+"types": [
+"Cinéma"
+],
+"lien": "https://www.ticketingcine.com/?EMS1153#showmovie?id=SOF6K",
 "resume": ""
 },
 {
