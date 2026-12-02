@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-01",
+"maj": "2026-12-02",
 "rayon_km": 25,
 "evenements": [
 {
@@ -1263,20 +1263,6 @@
 "resume": ""
 },
 {
-"titre": "Thé dansant",
-"commune": "La Roche-Vanneau",
-"km": 21,
-"periodes": [
-[
-"2026-12-06",
-"2026-12-06"
-]
-],
-"types": [],
-"lien": "",
-"resume": ""
-},
-{
 "titre": "Repas animé du Téléthon - Trois communes ensemble pour le Téléthon",
 "commune": "Saint-Germain-de-Modéon",
 "km": 23,
@@ -1365,20 +1351,6 @@
 "resume": ""
 },
 {
-"titre": "Bal Trad de la Maison Pour Tous",
-"commune": "Semur-en-Auxois",
-"km": 9,
-"periodes": [
-[
-"2026-12-11",
-"2026-12-11"
-]
-],
-"types": [],
-"lien": "https://www.maisonpourtous-semur.fr/",
-"resume": ""
-},
-{
 "titre": "Atelier de Noël : pliage en folie",
 "commune": "Semur-en-Auxois",
 "km": 9,
@@ -1390,6 +1362,20 @@
 ],
 "types": [],
 "lien": "",
+"resume": ""
+},
+{
+"titre": "Bal Trad de la Maison Pour Tous",
+"commune": "Semur-en-Auxois",
+"km": 9,
+"periodes": [
+[
+"2026-12-11",
+"2026-12-11"
+]
+],
+"types": [],
+"lien": "https://www.maisonpourtous-semur.fr/",
 "resume": ""
 },
 {
@@ -1607,6 +1593,20 @@
 "resume": ""
 },
 {
+"titre": "Thé dansant",
+"commune": "La Roche-Vanneau",
+"km": 21,
+"periodes": [
+[
+"2026-12-13",
+"2026-12-13"
+]
+],
+"types": [],
+"lien": "",
+"resume": ""
+},
+{
 "titre": "Marché de Noël de Saint-Germain-de-Modéon",
 "commune": "Saint-Germain-de-Modéon",
 "km": 23,
@@ -1684,20 +1684,6 @@
 "resume": ""
 },
 {
-"titre": "Atelier gravure avec Adeline Piovoso",
-"commune": "Semur-en-Auxois",
-"km": 9,
-"periodes": [
-[
-"2026-12-19",
-"2026-12-19"
-]
-],
-"types": [],
-"lien": "",
-"resume": ""
-},
-{
 "titre": "Concert de Noël de l'EMDAM",
 "commune": "Semur-en-Auxois",
 "km": 9,
@@ -1711,6 +1697,20 @@
 "Concert"
 ],
 "lien": "https://emdam.opentalent.fr/",
+"resume": ""
+},
+{
+"titre": "Atelier gravure avec Adeline Piovoso",
+"commune": "Semur-en-Auxois",
+"km": 9,
+"periodes": [
+[
+"2026-12-19",
+"2026-12-19"
+]
+],
+"types": [],
+"lien": "",
 "resume": ""
 },
 {
